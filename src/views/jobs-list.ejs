@@ -1,0 +1,226 @@
+<div class="jobs-container">
+    <div class="jobs-header">
+        <h1>Explore Jobs</h1>
+        <div class="filter-bar">
+            <input type="text" placeholder="Job title or keyword..." class="filter-input">
+            <input type="text" placeholder="Location..." class="filter-input">
+            <select class="filter-select">
+                <option value="">Job Type</option>
+                <option value="fulltime">Full Time</option>
+                <option value="parttime">Part Time</option>
+                <option value="contract">Contract</option>
+            </select>
+            <button class="btn-filter">Filter</button>
+        </div>
+    </div>
+
+    <div class="jobs-grid">
+        <div class="job-card">
+            <div class="job-card-header">
+                <h3>Senior Frontend Developer</h3>
+                <span class="job-type">Full Time</span>
+            </div>
+            <p class="company">Tech Corp Inc.</p>
+            <p class="location">📍 San Francisco, CA</p>
+            <p class="salary">💰 $120K - $160K/year</p>
+            <p class="description">We're looking for an experienced Frontend Developer with React expertise...</p>
+            <div class="job-tags">
+                <span class="tag">React</span>
+                <span class="tag">JavaScript</span>
+                <span class="tag">CSS</span>
+            </div>
+            <div class="job-actions">
+                <a href="/jobs/1" class="btn btn-primary">View Details</a>
+                <button class="btn btn-secondary">Save</button>
+            </div>
+        </div>
+
+        <div class="job-card">
+            <div class="job-card-header">
+                <h3>Backend Engineer</h3>
+                <span class="job-type">Full Time</span>
+            </div>
+            <p class="company">StartUp XYZ</p>
+            <p class="location">📍 New York, NY</p>
+            <p class="salary">💰 $100K - $140K/year</p>
+            <p class="description">Join our growing team as a Backend Engineer working with Node.js and MongoDB...</p>
+            <div class="job-tags">
+                <span class="tag">Node.js</span>
+                <span class="tag">MongoDB</span>
+                <span class="tag">Express</span>
+            </div>
+            <div class="job-actions">
+                <a href="/jobs/2" class="btn btn-primary">View Details</a>
+                <button class="btn btn-secondary">Save</button>
+            </div>
+        </div>
+
+        <div class="job-card">
+            <div class="job-card-header">
+                <h3>UX/UI Designer</h3>
+                <span class="job-type">Full Time</span>
+            </div>
+            <p class="company">Design Studio Co.</p>
+            <p class="location">📍 Remote</p>
+            <p class="salary">💰 $80K - $110K/year</p>
+            <p class="description">Create beautiful and intuitive user experiences for web and mobile applications...</p>
+            <div class="job-tags">
+                <span class="tag">Figma</span>
+                <span class="tag">UI/UX</span>
+                <span class="tag">Prototyping</span>
+            </div>
+            <div class="job-actions">
+                <a href="/jobs/3" class="btn btn-primary">View Details</a>
+                <button class="btn btn-secondary">Save</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    .jobs-container {
+        max-width: 1200px;
+        margin: 0 auto;
+    }
+    .jobs-header {
+        margin-bottom: 2rem;
+    }
+    .jobs-header h1 {
+        font-size: 2rem;
+        margin-bottom: 1.5rem;
+        color: #333;
+    }
+    .filter-bar {
+        display: flex;
+        gap: 1rem;
+        flex-wrap: wrap;
+    }
+    .filter-input,
+    .filter-select {
+        padding: 0.7rem 1rem;
+        border: 1px solid #ddd;
+        border-radius: 6px;
+        font-size: 0.95rem;
+        flex: 1;
+        min-width: 150px;
+    }
+    .filter-input:focus,
+    .filter-select:focus {
+        outline: none;
+        border-color: #0077b5;
+        box-shadow: 0 0 0 2px rgba(0,119,181,0.1);
+    }
+    .btn-filter {
+        padding: 0.7rem 2rem;
+        background-color: #0077b5;
+        color: white;
+        border: none;
+        border-radius: 6px;
+        cursor: pointer;
+        font-weight: 600;
+        transition: background-color 0.3s;
+    }
+    .btn-filter:hover {
+        background-color: #005885;
+    }
+    .jobs-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+        gap: 1.5rem;
+        margin-top: 2rem;
+    }
+    .job-card {
+        background: white;
+        border: 1px solid #ddd;
+        border-radius: 8px;
+        padding: 1.5rem;
+        transition: all 0.3s;
+        box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    }
+    .job-card:hover {
+        box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+        border-color: #0077b5;
+    }
+    .job-card-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: start;
+        margin-bottom: 1rem;
+    }
+    .job-card-header h3 {
+        font-size: 1.2rem;
+        color: #333;
+        margin: 0;
+    }
+    .job-type {
+        background-color: #e7f3ff;
+        color: #0077b5;
+        padding: 0.3rem 0.8rem;
+        border-radius: 4px;
+        font-size: 0.8rem;
+        font-weight: 600;
+    }
+    .job-card p {
+        margin: 0.5rem 0;
+        font-size: 0.9rem;
+    }
+    .company {
+        font-weight: 600;
+        color: #0077b5;
+    }
+    .location,
+    .salary {
+        color: #666;
+    }
+    .description {
+        color: #777;
+        line-height: 1.5;
+        margin: 1rem 0;
+    }
+    .job-tags {
+        display: flex;
+        gap: 0.5rem;
+        margin: 1rem 0;
+        flex-wrap: wrap;
+    }
+    .tag {
+        background-color: #f0f0f0;
+        color: #333;
+        padding: 0.3rem 0.8rem;
+        border-radius: 20px;
+        font-size: 0.8rem;
+    }
+    .job-actions {
+        display: flex;
+        gap: 0.8rem;
+        margin-top: 1rem;
+    }
+    .btn {
+        padding: 0.6rem 1.2rem;
+        border: none;
+        border-radius: 6px;
+        cursor: pointer;
+        font-weight: 600;
+        font-size: 0.9rem;
+        transition: all 0.3s;
+        text-decoration: none;
+        display: inline-block;
+    }
+    .btn-primary {
+        background-color: #0077b5;
+        color: white;
+        flex: 1;
+    }
+    .btn-primary:hover {
+        background-color: #005885;
+    }
+    .btn-secondary {
+        background-color: white;
+        color: #0077b5;
+        border: 2px solid #0077b5;
+        flex: 1;
+    }
+    .btn-secondary:hover {
+        background-color: #e7f3ff;
+    }
+</style>

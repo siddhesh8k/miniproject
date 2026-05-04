@@ -1,0 +1,250 @@
+<div class="apply-container">
+    <div class="apply-header">
+        <h1>Apply for Senior Frontend Developer</h1>
+        <p>at Tech Corp Inc.</p>
+    </div>
+
+    <div class="apply-content">
+        <form class="apply-form">
+            <div class="form-section">
+                <h3>Personal Information</h3>
+                
+                <div class="form-group">
+                    <label for="fullname">Full Name *</label>
+                    <input type="text" id="fullname" name="fullname" required placeholder="John Doe">
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address *</label>
+                    <input type="email" id="email" name="email" required placeholder="john@example.com">
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone Number *</label>
+                    <input type="tel" id="phone" name="phone" required placeholder="+1 (555) 123-4567">
+                </div>
+
+                <div class="form-group">
+                    <label for="location">Current Location *</label>
+                    <input type="text" id="location" name="location" required placeholder="City, State">
+                </div>
+            </div>
+
+            <div class="form-section">
+                <h3>Professional Information</h3>
+                
+                <div class="form-group">
+                    <label for="experience">Years of Experience *</label>
+                    <select id="experience" name="experience" required>
+                        <option value="">Select experience level</option>
+                        <option value="0-2">0-2 years</option>
+                        <option value="2-5">2-5 years</option>
+                        <option value="5-10">5-10 years</option>
+                        <option value="10+">10+ years</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="currentRole">Current Job Title *</label>
+                    <input type="text" id="currentRole" name="currentRole" required placeholder="e.g., Frontend Developer">
+                </div>
+
+                <div class="form-group">
+                    <label for="skills">Key Skills *</label>
+                    <textarea id="skills" name="skills" required placeholder="List your key skills separated by commas..."></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="summary">Professional Summary *</label>
+                    <textarea id="summary" name="summary" required placeholder="Tell us about yourself and why you're interested in this role..."></textarea>
+                </div>
+            </div>
+
+            <div class="form-section">
+                <h3>Resume & Documents</h3>
+                
+                <div class="form-group">
+                    <label for="resume">Upload Resume *</label>
+                    <div class="file-upload">
+                        <input type="file" id="resume" name="resume" accept=".pdf,.doc,.docx" required>
+                        <span>📎 Choose file (PDF, DOC, DOCX)</span>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="coverLetter">Cover Letter</label>
+                    <textarea id="coverLetter" name="coverLetter" placeholder="Optional: Add a cover letter..."></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="portfolio">Portfolio URL</label>
+                    <input type="url" id="portfolio" name="portfolio" placeholder="https://your-portfolio.com">
+                </div>
+            </div>
+
+            <div class="form-section">
+                <div class="form-group checkbox">
+                    <input type="checkbox" id="agree" name="agree" required>
+                    <label for="agree">I agree to the terms and conditions and want to receive updates about similar jobs</label>
+                </div>
+            </div>
+
+            <div class="form-actions">
+                <button type="submit" class="btn-submit">Submit Application</button>
+                <a href="/jobs/1" class="btn-cancel">Cancel</a>
+            </div>
+        </form>
+    </div>
+</div>
+
+<style>
+    .apply-container {
+        max-width: 700px;
+        margin: 0 auto;
+    }
+    .apply-header {
+        background: white;
+        padding: 2rem;
+        border-radius: 8px;
+        border: 1px solid #ddd;
+        margin-bottom: 2rem;
+    }
+    .apply-header h1 {
+        font-size: 2rem;
+        margin: 0 0 0.5rem 0;
+        color: #333;
+    }
+    .apply-header p {
+        color: #0077b5;
+        font-size: 1.1rem;
+        margin: 0;
+    }
+    .apply-content {
+        background: white;
+        padding: 2rem;
+        border-radius: 8px;
+        border: 1px solid #ddd;
+    }
+    .form-section {
+        margin-bottom: 2rem;
+    }
+    .form-section:last-child {
+        margin-bottom: 1.5rem;
+    }
+    .form-section h3 {
+        font-size: 1.2rem;
+        margin-bottom: 1.5rem;
+        color: #333;
+        padding-bottom: 0.8rem;
+        border-bottom: 2px solid #e7f3ff;
+    }
+    .form-group {
+        margin-bottom: 1.5rem;
+    }
+    .form-group label {
+        display: block;
+        margin-bottom: 0.5rem;
+        font-weight: 600;
+        color: #333;
+        font-size: 0.95rem;
+    }
+    .form-group input[type="text"],
+    .form-group input[type="email"],
+    .form-group input[type="tel"],
+    .form-group input[type="url"],
+    .form-group select,
+    .form-group textarea {
+        width: 100%;
+        padding: 0.8rem;
+        border: 1px solid #ddd;
+        border-radius: 6px;
+        font-size: 0.95rem;
+        font-family: inherit;
+    }
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+        outline: none;
+        border-color: #0077b5;
+        box-shadow: 0 0 0 2px rgba(0,119,181,0.1);
+    }
+    .form-group textarea {
+        resize: vertical;
+        min-height: 100px;
+    }
+    .file-upload {
+        position: relative;
+        border: 2px dashed #ddd;
+        border-radius: 6px;
+        padding: 2rem;
+        text-align: center;
+        cursor: pointer;
+        transition: all 0.3s;
+    }
+    .file-upload:hover {
+        border-color: #0077b5;
+        background-color: #f9f9f9;
+    }
+    .file-upload input[type="file"] {
+        display: none;
+    }
+    .file-upload span {
+        display: block;
+        color: #666;
+        font-weight: 500;
+    }
+    .form-group.checkbox {
+        display: flex;
+        align-items: center;
+        margin-bottom: 1rem;
+    }
+    .form-group.checkbox input[type="checkbox"] {
+        width: auto;
+        margin-right: 0.8rem;
+        cursor: pointer;
+    }
+    .form-group.checkbox label {
+        margin: 0;
+        font-weight: 400;
+        cursor: pointer;
+    }
+    .form-actions {
+        display: flex;
+        gap: 1rem;
+        margin-top: 2rem;
+        padding-top: 2rem;
+        border-top: 1px solid #ddd;
+    }
+    .btn-submit {
+        flex: 1;
+        padding: 1rem;
+        background-color: #0077b5;
+        color: white;
+        border: none;
+        border-radius: 6px;
+        font-size: 1rem;
+        font-weight: 600;
+        cursor: pointer;
+        transition: background-color 0.3s;
+    }
+    .btn-submit:hover {
+        background-color: #005885;
+    }
+    .btn-cancel {
+        flex: 1;
+        padding: 1rem;
+        background-color: white;
+        color: #0077b5;
+        border: 2px solid #0077b5;
+        border-radius: 6px;
+        text-align: center;
+        text-decoration: none;
+        font-size: 1rem;
+        font-weight: 600;
+        cursor: pointer;
+        transition: all 0.3s;
+    }
+    .btn-cancel:hover {
+        background-color: #e7f3ff;
+    }
+</style>

@@ -1,0 +1,238 @@
+<div class="create-job-container">
+    <div class="create-job-header">
+        <h1>Post a New Job</h1>
+        <p>Fill in the details below to create a new job posting</p>
+    </div>
+
+    <form class="job-form">
+        <div class="form-section">
+            <h3>Job Details</h3>
+            
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="jobTitle">Job Title *</label>
+                    <input type="text" id="jobTitle" name="jobTitle" required placeholder="e.g., Senior Frontend Developer">
+                </div>
+                <div class="form-group">
+                    <label for="jobType">Job Type *</label>
+                    <select id="jobType" name="jobType" required>
+                        <option value="">Select job type</option>
+                        <option value="fulltime">Full Time</option>
+                        <option value="parttime">Part Time</option>
+                        <option value="contract">Contract</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="location">Location *</label>
+                    <input type="text" id="location" name="location" required placeholder="e.g., San Francisco, CA">
+                </div>
+                <div class="form-group">
+                    <label for="experience">Experience Level *</label>
+                    <select id="experience" name="experience" required>
+                        <option value="">Select experience level</option>
+                        <option value="entry">Entry Level</option>
+                        <option value="mid">Mid-Level</option>
+                        <option value="senior">Senior</option>
+                        <option value="lead">Lead/Manager</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="minSalary">Minimum Salary</label>
+                    <input type="number" id="minSalary" name="minSalary" placeholder="e.g., 80000">
+                </div>
+                <div class="form-group">
+                    <label for="maxSalary">Maximum Salary</label>
+                    <input type="number" id="maxSalary" name="maxSalary" placeholder="e.g., 120000">
+                </div>
+            </div>
+        </div>
+
+        <div class="form-section">
+            <h3>Job Description</h3>
+            
+            <div class="form-group">
+                <label for="description">Job Description *</label>
+                <textarea id="description" name="description" required placeholder="Describe the role, responsibilities, and what you're looking for..." rows="6"></textarea>
+            </div>
+
+            <div class="form-group">
+                <label for="responsibilities">Key Responsibilities *</label>
+                <textarea id="responsibilities" name="responsibilities" required placeholder="List key responsibilities (one per line)" rows="4"></textarea>
+            </div>
+        </div>
+
+        <div class="form-section">
+            <h3>Requirements</h3>
+            
+            <div class="form-group">
+                <label for="requirements">Required Skills & Qualifications *</label>
+                <textarea id="requirements" name="requirements" required placeholder="List required skills and qualifications (one per line)" rows="4"></textarea>
+            </div>
+
+            <div class="form-group">
+                <label for="niceToHave">Nice to Have</label>
+                <textarea id="niceToHave" name="niceToHave" placeholder="Additional skills or experience that would be beneficial" rows="3"></textarea>
+            </div>
+        </div>
+
+        <div class="form-section">
+            <h3>Benefits & Additional Info</h3>
+            
+            <div class="form-group">
+                <label for="benefits">Benefits</label>
+                <textarea id="benefits" name="benefits" placeholder="List benefits (healthcare, remote options, etc.)" rows="3"></textarea>
+            </div>
+
+            <div class="form-group">
+                <label for="industry">Industry</label>
+                <select id="industry" name="industry">
+                    <option value="">Select industry</option>
+                    <option value="technology">Technology</option>
+                    <option value="finance">Finance</option>
+                    <option value="healthcare">Healthcare</option>
+                    <option value="retail">Retail</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="form-actions">
+            <button type="submit" class="btn-post">Post Job</button>
+            <a href="/recruiter/dashboard" class="btn-cancel">Cancel</a>
+        </div>
+    </form>
+</div>
+
+<style>
+    .create-job-container {
+        max-width: 800px;
+        margin: 0 auto;
+    }
+    .create-job-header {
+        background: white;
+        padding: 2rem;
+        border-radius: 8px;
+        border: 1px solid #ddd;
+        margin-bottom: 2rem;
+        text-align: center;
+    }
+    .create-job-header h1 {
+        font-size: 2rem;
+        margin: 0 0 0.5rem 0;
+        color: #333;
+    }
+    .create-job-header p {
+        color: #666;
+        margin: 0;
+    }
+    .job-form {
+        background: white;
+        padding: 2rem;
+        border-radius: 8px;
+        border: 1px solid #ddd;
+    }
+    .form-section {
+        margin-bottom: 2.5rem;
+    }
+    .form-section:last-of-type {
+        margin-bottom: 1.5rem;
+    }
+    .form-section h3 {
+        font-size: 1.2rem;
+        margin-bottom: 1.5rem;
+        color: #333;
+        padding-bottom: 0.8rem;
+        border-bottom: 2px solid #e7f3ff;
+    }
+    .form-row {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 1.5rem;
+        margin-bottom: 1.5rem;
+    }
+    .form-row:last-child {
+        margin-bottom: 0;
+    }
+    .form-group {
+        margin-bottom: 1.5rem;
+    }
+    .form-group label {
+        display: block;
+        margin-bottom: 0.5rem;
+        font-weight: 600;
+        color: #333;
+        font-size: 0.95rem;
+    }
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+        width: 100%;
+        padding: 0.8rem;
+        border: 1px solid #ddd;
+        border-radius: 6px;
+        font-size: 0.95rem;
+        font-family: inherit;
+    }
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+        outline: none;
+        border-color: #0077b5;
+        box-shadow: 0 0 0 2px rgba(0,119,181,0.1);
+    }
+    .form-group textarea {
+        resize: vertical;
+        min-height: 100px;
+    }
+    .form-actions {
+        display: flex;
+        gap: 1rem;
+        margin-top: 2rem;
+        padding-top: 2rem;
+        border-top: 1px solid #ddd;
+    }
+    .btn-post {
+        flex: 1;
+        padding: 1rem;
+        background-color: #0077b5;
+        color: white;
+        border: none;
+        border-radius: 6px;
+        font-size: 1rem;
+        font-weight: 600;
+        cursor: pointer;
+        transition: background-color 0.3s;
+    }
+    .btn-post:hover {
+        background-color: #005885;
+    }
+    .btn-cancel {
+        flex: 1;
+        padding: 1rem;
+        background-color: white;
+        color: #0077b5;
+        border: 2px solid #0077b5;
+        border-radius: 6px;
+        text-align: center;
+        text-decoration: none;
+        font-size: 1rem;
+        font-weight: 600;
+        transition: all 0.3s;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    .btn-cancel:hover {
+        background-color: #e7f3ff;
+    }
+    @media (max-width: 640px) {
+        .form-row {
+            grid-template-columns: 1fr;
+        }
+    }
+</style>

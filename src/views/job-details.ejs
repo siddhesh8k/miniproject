@@ -1,0 +1,267 @@
+<div class="job-details-container">
+    <div class="job-details-header">
+        <div class="back-link">
+            <a href="/jobs">← Back to Jobs</a>
+        </div>
+        <div class="job-details-title">
+            <h1>Senior Frontend Developer</h1>
+            <p class="company">Tech Corp Inc.</p>
+        </div>
+        <div class="job-details-meta">
+            <span class="job-type">Full Time</span>
+            <span class="location">📍 San Francisco, CA</span>
+            <span class="posted">Posted 2 days ago</span>
+        </div>
+    </div>
+
+    <div class="job-details-content">
+        <div class="main-content">
+            <div class="section">
+                <h3>About the Role</h3>
+                <p>We're looking for an experienced Frontend Developer with 5+ years of React experience to join our growing team. You'll be working on cutting-edge web applications that serve millions of users worldwide.</p>
+            </div>
+
+            <div class="section">
+                <h3>Responsibilities</h3>
+                <ul>
+                    <li>Develop and maintain responsive web applications using React and TypeScript</li>
+                    <li>Collaborate with design and backend teams to implement user interfaces</li>
+                    <li>Optimize application performance and ensure cross-browser compatibility</li>
+                    <li>Write clean, maintainable code and conduct code reviews</li>
+                    <li>Participate in agile development practices and sprint planning</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h3>Required Skills</h3>
+                <div class="skills-grid">
+                    <span class="skill-tag">React</span>
+                    <span class="skill-tag">JavaScript/TypeScript</span>
+                    <span class="skill-tag">CSS/SCSS</span>
+                    <span class="skill-tag">REST APIs</span>
+                    <span class="skill-tag">Git</span>
+                    <span class="skill-tag">Webpack</span>
+                </div>
+            </div>
+
+            <div class="section">
+                <h3>Salary & Benefits</h3>
+                <p><strong>Salary:</strong> $120,000 - $160,000/year</p>
+                <ul>
+                    <li>Health insurance (medical, dental, vision)</li>
+                    <li>401(k) with company match</li>
+                    <li>Professional development budget</li>
+                    <li>Remote work options</li>
+                    <li>Flexible working hours</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="sidebar">
+            <div class="apply-section">
+                <button class="btn-apply">Apply Now</button>
+                <button class="btn-save">💾 Save Job</button>
+            </div>
+
+            <div class="job-info-box">
+                <h4>Job Information</h4>
+                <div class="info-item">
+                    <span class="label">Experience Level</span>
+                    <span class="value">Mid-Level</span>
+                </div>
+                <div class="info-item">
+                    <span class="label">Employment Type</span>
+                    <span class="value">Full Time</span>
+                </div>
+                <div class="info-item">
+                    <span class="label">Location</span>
+                    <span class="value">San Francisco, CA</span>
+                </div>
+                <div class="info-item">
+                    <span class="label">Industry</span>
+                    <span class="value">Technology</span>
+                </div>
+            </div>
+
+            <div class="company-info-box">
+                <h4>About Company</h4>
+                <p>Tech Corp Inc. is a leading technology company specializing in cloud-based solutions and web applications.</p>
+                <a href="#" class="company-link">View Company Page →</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    .job-details-container {
+        max-width: 1000px;
+        margin: 0 auto;
+    }
+    .back-link a {
+        color: #0077b5;
+        text-decoration: none;
+        font-weight: 500;
+        margin-bottom: 1rem;
+        display: inline-block;
+    }
+    .back-link a:hover {
+        text-decoration: underline;
+    }
+    .job-details-title h1 {
+        font-size: 2rem;
+        margin: 0.5rem 0;
+        color: #333;
+    }
+    .company {
+        color: #0077b5;
+        font-weight: 600;
+        font-size: 1.1rem;
+    }
+    .job-details-meta {
+        display: flex;
+        gap: 2rem;
+        margin: 1.5rem 0;
+        flex-wrap: wrap;
+    }
+    .job-type,
+    .location,
+    .posted {
+        font-size: 0.95rem;
+        color: #666;
+    }
+    .job-details-content {
+        display: grid;
+        grid-template-columns: 2fr 1fr;
+        gap: 2rem;
+        margin-top: 2rem;
+    }
+    .section {
+        background: white;
+        padding: 1.5rem;
+        border-radius: 8px;
+        border: 1px solid #ddd;
+        margin-bottom: 1.5rem;
+    }
+    .section h3 {
+        font-size: 1.3rem;
+        margin-bottom: 1rem;
+        color: #333;
+    }
+    .section p {
+        color: #666;
+        line-height: 1.6;
+        margin-bottom: 0.8rem;
+    }
+    .section ul {
+        list-style: none;
+        padding: 0;
+    }
+    .section li {
+        color: #666;
+        padding: 0.5rem 0;
+        padding-left: 1.5rem;
+        position: relative;
+    }
+    .section li:before {
+        content: "✓";
+        position: absolute;
+        left: 0;
+        color: #0077b5;
+        font-weight: bold;
+    }
+    .skills-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 0.8rem;
+    }
+    .skill-tag {
+        background-color: #e7f3ff;
+        color: #0077b5;
+        padding: 0.5rem 1rem;
+        border-radius: 20px;
+        font-size: 0.9rem;
+        display: inline-block;
+    }
+    .sidebar {
+        display: flex;
+        flex-direction: column;
+        gap: 1.5rem;
+    }
+    .apply-section,
+    .job-info-box,
+    .company-info-box {
+        background: white;
+        padding: 1.5rem;
+        border-radius: 8px;
+        border: 1px solid #ddd;
+    }
+    .btn-apply {
+        width: 100%;
+        padding: 1rem;
+        background-color: #0077b5;
+        color: white;
+        border: none;
+        border-radius: 6px;
+        font-size: 1rem;
+        font-weight: 600;
+        cursor: pointer;
+        margin-bottom: 0.8rem;
+        transition: background-color 0.3s;
+    }
+    .btn-apply:hover {
+        background-color: #005885;
+    }
+    .btn-save {
+        width: 100%;
+        padding: 1rem;
+        background-color: white;
+        color: #0077b5;
+        border: 2px solid #0077b5;
+        border-radius: 6px;
+        font-size: 1rem;
+        font-weight: 600;
+        cursor: pointer;
+        transition: all 0.3s;
+    }
+    .btn-save:hover {
+        background-color: #e7f3ff;
+    }
+    .job-info-box h4,
+    .company-info-box h4 {
+        font-size: 1.1rem;
+        margin-bottom: 1rem;
+        color: #333;
+    }
+    .info-item {
+        display: flex;
+        justify-content: space-between;
+        padding: 0.8rem 0;
+        border-bottom: 1px solid #f0f0f0;
+    }
+    .info-item .label {
+        color: #666;
+        font-weight: 500;
+    }
+    .info-item .value {
+        color: #333;
+        font-weight: 600;
+    }
+    .company-info-box p {
+        color: #666;
+        margin-bottom: 1rem;
+        line-height: 1.6;
+    }
+    .company-link {
+        color: #0077b5;
+        text-decoration: none;
+        font-weight: 600;
+    }
+    .company-link:hover {
+        text-decoration: underline;
+    }
+    @media (max-width: 768px) {
+        .job-details-content {
+            grid-template-columns: 1fr;
+        }
+    }
+</style>
